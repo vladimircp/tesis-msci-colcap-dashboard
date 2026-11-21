@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Temporary and Lock files
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# IDE / VS Code
+.vscode/
+.idea/
+*.ipynb_checkpoints/

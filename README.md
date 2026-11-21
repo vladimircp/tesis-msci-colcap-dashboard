@@ -48,6 +48,8 @@ Puedes desplegar esta aplicación directamente y de forma gratuita conectando es
 
 ## 📊 Estructura del Proyecto
 
-- `dashboard.py`: Aplicación principal de visualización interactiva, análisis exploratorio (EDA), auditoría PCA, entrenamiento de modelos, matrices de confusión, curvas ROC, simulación de backtesting y gobernanza bajo CRISP-ML.
+- `dashboard.py`: punto de entrada (Streamlit Cloud); ejecuta el nuevo dashboard ubicado en `webapp/app.py`.
+- `webapp/`: dashboard actual (7 fases CRISP-ML): `app.py` (interfaz), `pipeline.py` (cálculos), `tables.py` / `figures.py` (tablas y figuras de la tesis), `cache_util.py` y `cache/` (resultados precalculados de los 5 emisores).
+- `dashboard_v1_respaldo.py`: versión anterior del dashboard (respaldo).
 - `requirements.txt`: Lista de dependencias y librerías requeridas.
-- `acciones.xlsx` / `acciones_real.xlsx`: Datasets financieros de cotizaciones de la Bolsa de Valores de Colombia (bvc).
+- `acciones_real.xlsx` (usado por el dashboard) / `acciones.xlsx`: Datasets financieros de cotizaciones de la Bolsa de Valores de Colombia (bvc).
