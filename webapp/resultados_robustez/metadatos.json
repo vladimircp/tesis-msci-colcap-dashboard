@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-14T12:28:28",
+  "datos": "acciones_real.xlsx",
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "torch": "2.15.0",
+  "nota": "redes.csv calculado con dl.py (misma configuración que robustez.redes_reales)"
+}

@@ -31,8 +31,8 @@ Puedes desplegar esta aplicación directamente y de forma gratuita conectando es
 ### Opción 3: Localmente en tu Computadora
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-   cd TU_REPOSITORIO
+   git clone https://github.com/vladimircp/tesis-msci-colcap-dashboard.git
+   cd tesis-msci-colcap-dashboard
    ```
 2. Instala las dependencias:
    ```bash
@@ -49,7 +49,38 @@ Puedes desplegar esta aplicación directamente y de forma gratuita conectando es
 ## 📊 Estructura del Proyecto
 
 - `dashboard.py`: punto de entrada (Streamlit Cloud); ejecuta el nuevo dashboard ubicado en `webapp/app.py`.
-- `webapp/`: dashboard actual (7 fases CRISP-ML): `app.py` (interfaz), `pipeline.py` (cálculos), `tables.py` / `figures.py` (tablas y figuras de la tesis), `cache_util.py` y `cache/` (resultados precalculados de los 5 emisores).
+- `webapp/`: dashboard actual (8 fases: las 7 fases CRISP-ML y la fase VIII de robustez): `app.py` (interfaz), `pipeline.py` (cálculos), `tables.py` / `figures.py` (tablas y figuras de la tesis), `cache_util.py` y `cache/` (resultados precalculados de los 5 emisores).
 - `dashboard_v1_respaldo.py`: versión anterior del dashboard (respaldo).
 - `requirements.txt`: Lista de dependencias y librerías requeridas.
 - `acciones_real.xlsx` (usado por el dashboard) / `acciones.xlsx`: Datasets financieros de cotizaciones de la Bolsa de Valores de Colombia (bvc).
+- `requirements.txt`: versiones exactas con las que se reprodujeron los resultados de la tesis; `requirements-dl.txt` añade PyTorch para las redes reales.
+
+---
+
+## 🔬 Análisis complementarios y pruebas de robustez (Sección 6.6 de la tesis)
+
+Respondiendo a las observaciones de los jurados, se añadieron al pipeline los análisis de la Sección 6.6, implementados en
+`webapp/robustez.py` y visibles en la fase **VIII. Robustez y Análisis Complementarios** del dashboard:
+
+| Análisis | Resultado guardado |
+|---|---|
+| IC 95 % del ROC-AUC (bootstrap por bloques), prueba de permutación y corrección de Holm | `auc.csv` |
+| Umbral de decisión calibrado en el conjunto de prueba (índice de Youden) | `umbral.csv` |
+| Composición de la variable objetivo y reentrenamiento sin jornadas sin variación | `composicion.csv`, `sin_ceros.csv` |
+| Redes LSTM, GRU y CNN reales en PyTorch | `redes.csv` |
+| Validación walk-forward de ventana expansiva | `walk_forward.csv` |
+| Backtesting con ejecución en la apertura t+1 y 4x1000; estrategias aleatorias con igual exposición | `backtest.csv`, `aleatorias.csv` |
+| Sensibilidad a la reconstrucción de la apertura y al volumen de control | `sensibilidad.csv` |
+| PCA estandarizado frente a PCA de covarianza | `pca.csv` |
+
+Los resultados precalculados están en `webapp/resultados_robustez/` (con `metadatos.json`). Para regenerarlos:
+
+```bash
+cd webapp
+pip install -r requirements-dl.txt        # incluye PyTorch
+python run_robustez.py                    # todo (~1 a 1.5 h en CPU)
+python run_robustez.py --sin-redes        # sin redes reales (~20 min)
+```
+
+Las semillas son fijas (42 para los modelos y el bootstrap, 7 para las estrategias aleatorias, 42-44 para las redes), por lo que
+los resultados coinciden con las tablas del documento. Los scripts originales de estos análisis están en `analisis_complementario/`.

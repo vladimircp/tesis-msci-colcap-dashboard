@@ -1,0 +1,3 @@
+# Dependencia adicional para las redes LSTM, GRU y CNN reales (Sección 6.6.5); no se requiere en Streamlit Cloud
+-r requirements.txt
+torch==2.15.0

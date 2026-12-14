@@ -109,7 +109,7 @@ symbol = st.sidebar.selectbox("Emisor", symbols, index=symbols.index(default_sym
 
 PHASES = ["I. Comprensión del Negocio", "II. Comprensión de los Datos (EDA)", "III. Preparación de los Datos",
           "IV. Modelamiento y PCA", "V. Evaluación y Backtesting", "VI. Monitoreo y Salud del Modelo",
-          "VII. Consolidado de los 5 Emisores"]
+          "VII. Consolidado de los 5 Emisores", "VIII. Robustez y Análisis Complementarios"]
 ph_idx = int(qp.get("phase", 1)) - 1
 phase = st.sidebar.radio("Fase metodológica", PHASES, index=min(max(ph_idx, 0), len(PHASES) - 1))
 
@@ -142,7 +142,7 @@ period = f"Datos del {_d0:%d/%m/%Y} al {_d1:%d/%m/%Y}"
 SRC_T = f"Fuente: Bolsa de Valores de Colombia (bvc), Yahoo Finance y cálculos de la tesis. {period}."
 SRC_F = f"Fuente: Bolsa de Valores de Colombia y Yahoo Finance. {period}."
 
-if phase != PHASES[0] and phase != PHASES[-1]:
+if phase not in (PHASES[0], PHASES[6], PHASES[7]):
     with st.spinner(f"Ejecutando el pipeline completo para {name} (limpieza → indicadores → Random Search → backtesting)..."):
         R = run_cached(raw, symbol, p, data_tag)
     st.sidebar.download_button(f"⬇ Todas las tablas de {name} (Excel)", excel_bytes(T.all_tables(R)),
@@ -238,7 +238,7 @@ elif phase == PHASES[5]:
             f_.unlink()
         st.rerun()
 
-else:
+elif phase == PHASES[6]:
     st.header("VII. Consolidado de los cinco emisores de la tesis")
     prog = st.progress(0.0, "Calculando ...")
     RES = []
@@ -274,3 +274,7 @@ else:
     book = {"Cobertura": T.t_coverage(RES), "Saneamiento": T.t_cleaning(RES), "Particiones": T.t_splits(RES),
             "VIF_agregado": vt, "Hiperparametros": T.t_hyper(RES), "KS": T.t_ks(RES), "Resumen": pd.DataFrame(summ)}
     st.download_button("⬇ Libro Excel consolidado", excel_bytes(book), file_name="consolidado_tesis.xlsx")
+
+if phase == PHASES[7]:
+    import robustez_view as RV
+    RV.render(raw, data_tag, show_table, show_fig, SRC_T)
