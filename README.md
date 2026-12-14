@@ -1,5 +1,10 @@
 # Portafolio Cuantitativo y Dashboard MSCI COLCAP - Machine Learning & CRISP-ML
 
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tesis-msci-colcap-javeriana.streamlit.app/)
+
+🌐 **Acceso Directo al Dashboard en Línea:** [Dashboard MSCI COLCAP - CRISP-ML & IEEE · Streamlit](https://tesis-msci-colcap-javeriana.streamlit.app/)
+
 Este repositorio contiene la plataforma interactiva y el pipeline analítico del trabajo de grado de Maestría en Ciencia de Datos:
 **"Predicción de la Dirección de la Tendencia de Precios en Acciones del Índice MSCI COLCAP mediante el Uso de Modelos de Aprendizaje de Máquina Supervisados e Indicadores de Análisis Técnico"**
 
