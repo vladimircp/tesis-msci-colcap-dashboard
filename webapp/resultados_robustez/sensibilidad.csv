@@ -1,0 +1,121 @@
+﻿Escenario,Emisor,Modelo,AUC_val,Patrones_pre2023
+Base,Ecopetrol,SVM,0.4706718508298842,154
+Base,Ecopetrol,Random Forest,0.5190016305029475,154
+Base,Ecopetrol,LSTM Proxy,0.4988398344412392,154
+Base,Ecopetrol,GRU Proxy,0.4555896985659935,154
+Base,Ecopetrol,CNN Proxy,0.46851875078389565,154
+Base,Ecopetrol,XGBoost,0.5242694092562399,154
+Base,Bancolombia,SVM,0.5292996616526029,213
+Base,Bancolombia,Random Forest,0.5423443805796747,213
+Base,Bancolombia,LSTM Proxy,0.5206167706167706,213
+Base,Bancolombia,GRU Proxy,0.5387468916880681,213
+Base,Bancolombia,CNN Proxy,0.4835106599812482,213
+Base,Bancolombia,XGBoost,0.562380253556724,213
+Base,Grupo SURA,SVM,0.5274162798408486,178
+Base,Grupo SURA,Random Forest,0.4999378315649867,178
+Base,Grupo SURA,LSTM Proxy,0.5183811339522546,178
+Base,Grupo SURA,GRU Proxy,0.5203083554376657,178
+Base,Grupo SURA,CNN Proxy,0.49830072944297077,178
+Base,Grupo SURA,XGBoost,0.49991710875331563,178
+Base,ISA,SVM,0.5115929314450433,201
+Base,ISA,Random Forest,0.5455153110247734,201
+Base,ISA,LSTM Proxy,0.5410556878472658,201
+Base,ISA,GRU Proxy,0.5398650624556126,201
+Base,ISA,CNN Proxy,0.5546434390274471,201
+Base,ISA,XGBoost,0.5456197518486026,201
+Base,Grupo Nutresa,SVM,0.4789578163771713,213
+Base,Grupo Nutresa,Random Forest,0.5612655086848636,213
+Base,Grupo Nutresa,LSTM Proxy,0.5529156327543424,213
+Base,Grupo Nutresa,GRU Proxy,0.5123200992555831,213
+Base,Grupo Nutresa,CNN Proxy,0.5316129032258065,213
+Base,Grupo Nutresa,XGBoost,0.5568114143920595,213
+Sin reconstrucción de apertura,Ecopetrol,SVM,0.4947531251306493,2
+Sin reconstrucción de apertura,Ecopetrol,Random Forest,0.5185312931142606,2
+Sin reconstrucción de apertura,Ecopetrol,LSTM Proxy,0.5181132154354279,2
+Sin reconstrucción de apertura,Ecopetrol,GRU Proxy,0.5164618086040386,2
+Sin reconstrucción de apertura,Ecopetrol,CNN Proxy,0.5193988042978385,2
+Sin reconstrucción de apertura,Ecopetrol,XGBoost,0.5136711400978302,2
+Sin reconstrucción de apertura,Bancolombia,SVM,0.48808650279238514,2
+Sin reconstrucción de apertura,Bancolombia,Random Forest,0.5476641800171211,2
+Sin reconstrucción de apertura,Bancolombia,LSTM Proxy,0.5450654274183686,2
+Sin reconstrucción de apertura,Bancolombia,GRU Proxy,0.522094492682728,2
+Sin reconstrucción de apertura,Bancolombia,CNN Proxy,0.48243039419510014,2
+Sin reconstrucción de apertura,Bancolombia,XGBoost,0.5513228160286984,2
+Sin reconstrucción de apertura,Grupo SURA,SVM,0.4850381299734748,2
+Sin reconstrucción de apertura,Grupo SURA,Random Forest,0.4976686836870026,2
+Sin reconstrucción de apertura,Grupo SURA,LSTM Proxy,0.48328705238726793,2
+Sin reconstrucción de apertura,Grupo SURA,GRU Proxy,0.5018132460212201,2
+Sin reconstrucción de apertura,Grupo SURA,CNN Proxy,0.4844164456233422,2
+Sin reconstrucción de apertura,Grupo SURA,XGBoost,0.4881983587533157,2
+Sin reconstrucción de apertura,ISA,SVM,0.4736600242302712,2
+Sin reconstrucción de apertura,ISA,Random Forest,0.5483769895976939,2
+Sin reconstrucción de apertura,ISA,LSTM Proxy,0.5086685883778251,2
+Sin reconstrucción de apertura,ISA,GRU Proxy,0.5076241801395329,2
+Sin reconstrucción de apertura,ISA,CNN Proxy,0.5408154739524585,2
+Sin reconstrucción de apertura,ISA,XGBoost,0.5506955758867025,2
+Sin reconstrucción de apertura,Grupo Nutresa,SVM,0.43579404466501237,1
+Sin reconstrucción de apertura,Grupo Nutresa,Random Forest,0.5517493796526054,1
+Sin reconstrucción de apertura,Grupo Nutresa,LSTM Proxy,0.5415260545905708,1
+Sin reconstrucción de apertura,Grupo Nutresa,GRU Proxy,0.5048759305210917,1
+Sin reconstrucción de apertura,Grupo Nutresa,CNN Proxy,0.553771712158809,1
+Sin reconstrucción de apertura,Grupo Nutresa,XGBoost,0.5328908188585607,1
+Volumen de control = 1,Ecopetrol,SVM,0.4706718508298842,154
+Volumen de control = 1,Ecopetrol,Random Forest,0.5190016305029475,154
+Volumen de control = 1,Ecopetrol,LSTM Proxy,0.4988398344412392,154
+Volumen de control = 1,Ecopetrol,GRU Proxy,0.4555896985659935,154
+Volumen de control = 1,Ecopetrol,CNN Proxy,0.46851875078389565,154
+Volumen de control = 1,Ecopetrol,XGBoost,0.5242694092562399,154
+Volumen de control = 1,Bancolombia,SVM,0.4838877338877339,213
+Volumen de control = 1,Bancolombia,Random Forest,0.5415087032734092,213
+Volumen de control = 1,Bancolombia,LSTM Proxy,0.5112001141412905,213
+Volumen de control = 1,Bancolombia,GRU Proxy,0.5430271900860136,213
+Volumen de control = 1,Bancolombia,CNN Proxy,0.4835106599812482,213
+Volumen de control = 1,Bancolombia,XGBoost,0.5500489176959765,213
+Volumen de control = 1,Grupo SURA,SVM,0.5037922745358091,178
+Volumen de control = 1,Grupo SURA,Random Forest,0.49498507957559684,178
+Volumen de control = 1,Grupo SURA,LSTM Proxy,0.4971816976127321,178
+Volumen de control = 1,Grupo SURA,GRU Proxy,0.5082062334217505,178
+Volumen de control = 1,Grupo SURA,CNN Proxy,0.49830072944297077,178
+Volumen de control = 1,Grupo SURA,XGBoost,0.4810593501326259,178
+Volumen de control = 1,ISA,SVM,0.5239378368216568,201
+Volumen de control = 1,ISA,Random Forest,0.5463299494506413,201
+Volumen de control = 1,ISA,LSTM Proxy,0.5088879141078665,201
+Volumen de control = 1,ISA,GRU Proxy,0.5354994360195513,201
+Volumen de control = 1,ISA,CNN Proxy,0.5546434390274471,201
+Volumen de control = 1,ISA,XGBoost,0.5465388310982997,201
+Volumen de control = 1,Grupo Nutresa,SVM,0.46558312655086853,213
+Volumen de control = 1,Grupo Nutresa,Random Forest,0.5604466501240695,213
+Volumen de control = 1,Grupo Nutresa,LSTM Proxy,0.5032630272952854,213
+Volumen de control = 1,Grupo Nutresa,GRU Proxy,0.4920719602977667,213
+Volumen de control = 1,Grupo Nutresa,CNN Proxy,0.5316129032258065,213
+Volumen de control = 1,Grupo Nutresa,XGBoost,0.5733622828784118,213
+"Volumen de control = 1,000,000",Ecopetrol,SVM,0.48916133617626156,154
+"Volumen de control = 1,000,000",Ecopetrol,Random Forest,0.5230987917555082,154
+"Volumen de control = 1,000,000",Ecopetrol,LSTM Proxy,0.46900999205652405,154
+"Volumen de control = 1,000,000",Ecopetrol,GRU Proxy,0.4464965090513818,154
+"Volumen de control = 1,000,000",Ecopetrol,CNN Proxy,0.46851875078389565,154
+"Volumen de control = 1,000,000",Ecopetrol,XGBoost,0.5237050043898156,154
+"Volumen de control = 1,000,000",Bancolombia,SVM,0.48065712771595126,213
+"Volumen de control = 1,000,000",Bancolombia,Random Forest,0.5540234804940687,213
+"Volumen de control = 1,000,000",Bancolombia,LSTM Proxy,0.528932778932779,213
+"Volumen de control = 1,000,000",Bancolombia,GRU Proxy,0.5183033712445477,213
+"Volumen de control = 1,000,000",Bancolombia,CNN Proxy,0.4835106599812482,213
+"Volumen de control = 1,000,000",Bancolombia,XGBoost,0.5298499857323388,213
+"Volumen de control = 1,000,000",Grupo SURA,SVM,0.5126927221485411,178
+"Volumen de control = 1,000,000",Grupo SURA,Random Forest,0.4939385775862069,178
+"Volumen de control = 1,000,000",Grupo SURA,LSTM Proxy,0.4970780835543766,178
+"Volumen de control = 1,000,000",Grupo SURA,GRU Proxy,0.5116876657824934,178
+"Volumen de control = 1,000,000",Grupo SURA,CNN Proxy,0.49830072944297077,178
+"Volumen de control = 1,000,000",Grupo SURA,XGBoost,0.4949643567639257,178
+"Volumen de control = 1,000,000",ISA,SVM,0.454432468563312,201
+"Volumen de control = 1,000,000",ISA,Random Forest,0.5424656389689602,201
+"Volumen de control = 1,000,000",ISA,LSTM Proxy,0.5317604545264653,201
+"Volumen de control = 1,000,000",ISA,GRU Proxy,0.5427476291932991,201
+"Volumen de control = 1,000,000",ISA,CNN Proxy,0.5546434390274471,201
+"Volumen de control = 1,000,000",ISA,XGBoost,0.5409825792705852,201
+"Volumen de control = 1,000,000",Grupo Nutresa,SVM,0.5823821339950372,213
+"Volumen de control = 1,000,000",Grupo Nutresa,Random Forest,0.563895781637717,213
+"Volumen de control = 1,000,000",Grupo Nutresa,LSTM Proxy,0.5073573200992556,213
+"Volumen de control = 1,000,000",Grupo Nutresa,GRU Proxy,0.508622828784119,213
+"Volumen de control = 1,000,000",Grupo Nutresa,CNN Proxy,0.5316129032258065,213
+"Volumen de control = 1,000,000",Grupo Nutresa,XGBoost,0.5521339950372208,213
